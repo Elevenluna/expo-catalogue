@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Каталог услуг</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="layout">
+
+    <aside class="sidebar">
+
+        <div class="group">
+            <button class="group-title">
+                Дополнительное оборудование для Вашего стенда
+            </button>
+
+            <ul class="sub-menu">
+                <li data-category="walls">Стеновые элементы</li>
+                <li data-category="floor">Напольное покрытие</li>
+                <li data-category="doors">Двери</li>
+                <li data-category="furniture">Мебель</li>
+                <li data-category="kitchen">Кухонное оборудование</li>
+                <li data-category="devices">Электроприборы</li>
+                <li data-category="accessories">Аксессуары</li>
+            </ul>
+
+        </div>
+
+        <div class="group">
+            <button class="group-title">Графические работы</button>
+            <ul class="sub-menu">
+                <li data-category="labelOnPanel">Надпись на фризовой панели</li>
+                <li data-category="logo">Логотип</li>
+                <li data-category="print">Полноцветная печать</li>
+                <li data-category="membrane">Ламинирование цветной пленкой</li>
+            </ul>
+        </div>
+
+        <div class="group">
+            <button class="group-title">Технические и инженерные услуги
+            </button>
+            <ul class="sub-menu">
+                <li data-category="connect">Сантехнические подключения</li>
+                <li data-category="compressedAir">Организация подачи сжатого воздуха</li>
+            </ul>
+        </div>
+
+        <div class="group">
+            <button class="group-title">Услуги связи
+            </button>
+            <ul class="sub-menu">
+                <li data-category="connectionServices"></li>
+            </ul>
+        </div>
+
+        <div class="group">
+            <button class="group-title">Мультимедийное оборудование
+            </button>
+            <ul class="sub-menu">
+                <li data-category="panel">Плазменные панели</li>
+            </ul>
+        </div>
+
+        <div class="group">
+            <button class="group-title">Персонал (уборка стенда, грузчики)
+            </button>
+            <ul class="sub-menu">
+                <li data-category="security">Охрана</li>
+                <li data-category="cleaning">Уборка</li>
+                <li data-category="specialists">Работа специалистов на стенде заказчика</li>
+            </ul>
+        </div>
+
+        <div class="group">
+            <button class="group-title">Пропуска для машин
+            </button>
+            <ul class="sub-menu">
+                <li data-category="auto">Въезд автотранспорта в павильон (кроме экспонатов)</li>
+            </ul>
+        </div>
+
+        <div class="group">
+           <button class="group-title">Транспортно-экспедиторские услуги
+           </button>
+           <ul class="sub-menu">
+                <li data-category="lift">Заказ автопогрузчика для погрузки и разгрузки</li>
+                <li data-category="carRent">Аренда транспортных средств</li>
+           </ul>
+       </div>
+
+        <div class="group">
+            <button class="group-title">Услуги по подвесам
+            </button>
+            <ul class="sub-menu">
+                <li data-category="service">Услуги по подвесам</li>
+            </ul>
+        </div>
+
+        <div class="group">
+            <button class="group-title">Аккредитация эксклюзивной застройки стендов
+            </button>
+        </div>
+
+        <div class="group">
+            <button class="group-title">Дополнительные монтажные работы
+            </button>
+            <ul class="sub-menu">
+                <li data-category="additional_time">Дополнительное время монтажных работ</li>
+            </ul>
+        </div>
+
+        <div class="group">
+            <button class="group-title">Рекламно-партнерские возможности участия Экспонентов
+            </button>
+        </div>
+
+        <div class="group">
+            <button class="group-title">Рекламные возможности в СМИ
+            </button>
+            <ul class="sub-menu">
+                <li data-category="media ad">Реклама в СМИ</li>
+                <li data-category="TV ad">Размещение в ТВ</li>
+                <li data-category="LED">Размещение LED</li>
+                <li data-category="pr">Подготовка PR материалов</li>
+                <li data-category="mall ad">Размещение рекламы в торговых центрах</li>
+            </ul>
+        </div>
+
+        <div class="group">
+            <button class="group-title">Рекламные возможности на площадке CAEx
+            </button>
+        </div>
+
+
+    </aside>
+
+
+    <!-- КОНТЕНТ -->
+    <main class="content">
+        <div class="search">
+            <label for="searchInput">Поиск</label>
+            <input id="searchInput" type="text" placeholder="Например, стул">
+        </div>
+
+        <h2 id="categoryTitle"></h2>
+
+        <div class="catalog" id="catalog">
+            <!-- товары -->
+        </div>
+    </main>
+</div>
+
+</body>
+
+<script type="module" src="view.js"></script>
+</html>

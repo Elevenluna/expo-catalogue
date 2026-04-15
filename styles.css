@@ -1,0 +1,153 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+}
+
+.layout {
+    display: flex;
+    height: 100vh;
+}
+
+.sidebar {
+    width: 30%;
+    overflow-y: auto;
+    height: 100vh;
+    background: #FFFFFF;
+    padding: 12px;
+}
+
+.group-title
+ {
+    width: 100%;
+    text-align: left;
+    background: none;
+    border: none;
+    padding: 10px 12px;
+    cursor: pointer;
+    font-weight: 500;
+    opacity: 0.5;
+}
+
+.group-title:hover
+{
+    background: #EAEFEF;
+}
+
+.sub-menu {
+    list-style: none;
+    padding-left: 16px;
+    margin: 6px 0 12px;
+    display: none;
+    opacity: 1.0
+}
+
+.sub-menu.open {
+  display: block;
+}
+
+.sub-menu li {
+    padding: 6px 10px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.sub-menu li:hover {
+    background: #FFFCFB;
+}
+
+/* контент */
+.content {
+    flex: 1;
+    overflow-y: auto;
+    height: 100vh;
+    padding: 24px;
+    background: #ebecec
+
+}
+.catalog {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+/* ноутбук */
+@media (max-width: 1200px) {
+    .catalog {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* телефон */
+@media (max-width: 700px) {
+    .catalog {
+        grid-template-columns: 1fr;
+    }
+}
+/* КАРТОЧКА */
+.card {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/*КАРТИНКА*/
+.card-image {
+    width: 100%;
+    height: 200px;
+    background: #f5f5f5;
+}
+/*
+.card-image img {
+    width: 90%;
+    height: 90%;
+    object-fit: contain;
+}*/
+.card-image img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain; /* обрезает красиво */
+    border-radius: 8px;
+}
+
+/* ТЕКСТ */
+.card-body {
+    padding: 18px;
+}
+
+.card-title {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.card-subtitle {
+    font-size: 15px;
+    color: #9a9a9a;
+    margin-bottom: 14px;
+    line-height: 1.4;
+}
+
+.card-price {
+    font-size: 18px;
+    font-weight: 595;
+}
+
+/* ПОИСК */
+.search input {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
